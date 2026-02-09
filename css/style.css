@@ -13,6 +13,25 @@ header, nav, footer{
     text-align: center;   
 }
 
+header{
+    display: flex;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    height: 60px;   
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+nav{
+    display: flex;
+    justify-content: space-evenly;    
+}
+
 main {
     background-color: blue;
     padding: 16px;
