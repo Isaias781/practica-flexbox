@@ -8,7 +8,7 @@ body{
 }
 
 header, nav, footer{
-    background-color: rgb(18, 234, 234);
+    background-color: rgb(5, 204, 248);
     padding: 16px;
     text-align: center;   
 }
@@ -33,7 +33,7 @@ nav{
 }
 
 main {
-    background-color: blue;
+    background-color: rgb(234, 58, 205);
     padding: 16px;
     display: flex;
     gap: 16px;
@@ -55,7 +55,7 @@ aside{
 }
 
 section{
-    background-color: orange;
+    background-color: rgb(240, 240, 239);
     margin: 8px 0;
     padding: 8px;
 }
