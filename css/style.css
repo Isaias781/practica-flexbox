@@ -1,72 +1,123 @@
-*{
+* {
     box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
 }
 
-body{
+body {
     margin: 0;
+    background-color: #e6f9ff;
 }
 
-header, nav, footer{
-    background-color: rgb(5, 204, 248);
-    padding: 16px;
-    text-align: center;   
-}
-
-header{
-    display: flex;
+header {
+    background-color: #05ccf8;
     height: 200px;
+    display: flex;
     justify-content: center;
     align-items: center;
+    font-size: 24px;
+    font-weight: bold;
 }
 
-footer{
-    height: 80px;   
+nav {
+    background-color: #05ccf8;
     display: flex;
-    justify-content: center;
-    align-items: center;    
+    justify-content: space-evenly;
+    padding: 12px;
 }
 
-nav{
-    display: flex;
-    justify-content: space-evenly;    
+nav a {
+    background-color: white;         
+    padding: 8px 16px;                
+    border-radius: 8px;
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+    border: 2px solid #0288a8;        
 }
 
 main {
-    background-color: rgb(234, 58, 205);
-    padding: 16px;
+    background-color: #ff4fd8;
+    padding: 20px;
     display: flex;
-    gap: 16px;
+    gap: 20px;
 }
 
-article{
-    background-color: yellow;
+aside {
+    background-color: #1bff1b;
     padding: 16px;
+    flex: 1;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+article {
+    background-color: #ffff1a;
+    padding: 20px;
     flex: 3;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    border-radius: 10px;
 }
 
-aside{
-    background-color: rgb(8, 254, 8);
-    padding: 16px;
-    flex: 1;
+article h2 {
+    margin: 0;
 }
 
-section{
-    background-color: rgb(240, 240, 239);
-    margin: 8px 0;
-    padding: 8px;
+section {
+    background-color: #f2f2f2;
+    padding: 12px;
+    border-radius: 6px;
 }
 
-@media (max-width: 768px){
-    main{
-        flex-direction: column;
+footer {
+    background-color: #05ccf8;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+/* TABLET */
+@media (min-width: 768px) and (max-width: 1023px) {
+
+    main {
+        flex-direction: column;   
+    }
+
+    article {
+        flex-direction: row;      
+        flex-wrap: wrap;
+    }
+
+    article h2 {
+        width: 100%;            
+    }
+
+    section {
+        width: 48%;             
+    }
+
+    aside {
+        width: 100%;              
     }
 }
 
-nav {
-flex-direction: column;
-gap: 8px;
+/* MOBILE */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    main {
+        flex-direction: column;
+    }
+
+    section {
+        width: 100%;
+    }
 }
